@@ -1,0 +1,24 @@
+# PlatformIO builds, bench captures, and local backups
+.pio/
+.pioenvs/
+.piolibdeps/
+*.log
+
+# Local editor files
+.vscode/c_cpp_properties.json
+.vscode/launch.json
+.vscode/.browse.c_cpp.db*
+.idea/
+
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+.envrc
+
+# Local system files
+Thumbs.db
+.DS_Store
